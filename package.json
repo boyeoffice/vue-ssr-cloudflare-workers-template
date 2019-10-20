@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build:client": "cross-env NODE_ENV=production webpack --config ./client.config.js",
+    "build:client": "node init && cross-env NODE_ENV=production webpack --config ./client.config.js",
     "serve": "vue-cli-service serve",
     "preview": "npm run build:client && cross-env NODE_ENV=production wrangler preview",
     "publish": "npm run build:client && cross-env NODE_ENV=production wrangler publish",
